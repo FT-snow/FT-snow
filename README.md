@@ -1,6 +1,6 @@
 # Prakhar Upadhyay
 
-I study computer science at Manipal University Jaipur and work as a software development intern at NXG CyberSecurity. I build full-stack web apps, mostly with AI, real-time 3D or security at their centre.
+I study computer science at Manipal University Jaipur and work as a software development intern at NXG CyberSecurity. I build full-stack web apps, real-time 3D or security at their centre.
 
 [Portfolio](https://portfolio-itr-6.vercel.app) · [Résumé](https://portfolio-itr-6.vercel.app/cv) · [LinkedIn](https://www.linkedin.com/in/prakhar-upadhyay-4790572bb) · [Email](mailto:boiz.prakhar@gmail.com)
 
