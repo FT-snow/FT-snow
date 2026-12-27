@@ -41,11 +41,11 @@ I study computer science at Manipal University Jaipur. I build full-stack web ap
       <p><a href="https://lightcone-black.vercel.app">Live site</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://dvinetra.vercel.app"><img src="assets/dvinetra.jpg" alt="Dvinetra screenshot"></a>
-      <h3>Dvinetra</h3>
-      <p>An explorable exoplanet with two warm seas on opposite sides, shaped by its own 2D climate model.</p>
-      <p><sub>Three.js, Next.js, Python</sub></p>
-      <p><a href="https://dvinetra.vercel.app">Live site</a></p>
+      <a href="https://cartograph-wheat.vercel.app"><img src="assets/cartograph.jpg" alt="Cartograph screenshot"></a>
+      <h3>Cartograph</h3>
+      <p>Opens any codebase as a map of its files and imports, explains each file in plain words, then quizzes you on it.</p>
+      <p><sub>TypeScript, static analysis</sub></p>
+      <p><a href="https://cartograph-wheat.vercel.app">Live site</a></p>
     </td>
   </tr>
   <tr>
@@ -66,18 +66,34 @@ I study computer science at Manipal University Jaipur. I build full-stack web ap
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://cartograph-wheat.vercel.app"><img src="assets/cartograph.jpg" alt="Cartograph screenshot"></a>
-      <h3>Cartograph</h3>
-      <p>Opens any codebase as a map of its files and imports, explains each file in plain words, then quizzes you on it.</p>
-      <p><sub>TypeScript, static analysis</sub></p>
-      <p><a href="https://cartograph-wheat.vercel.app">Live site</a></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://inkwell-neon.vercel.app"><img src="assets/inkwell.jpg" alt="Inkwell screenshot"></a>
       <h3>Inkwell</h3>
       <p>Story memory for fiction writers. It turns chapters into a knowledge graph, answers questions about the plot and points out contradictions.</p>
       <p><sub>Next.js, FastAPI, Cognee</sub></p>
       <p><a href="https://inkwell-neon.vercel.app">Live site</a> · <a href="https://github.com/FT-snow/INKWELL">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aegis-demo-ruby.vercel.app"><img src="assets/aegis.jpg" alt="Aegis screenshot"></a>
+      <h3>Aegis</h3>
+      <p>A testnet wallet for AI agents that follows your rules and seals a receipt for every decision. Built with two teammates.</p>
+      <p><sub>Solidity, ERC-4337, TypeScript, Hono</sub></p>
+      <p><a href="https://aegis-demo-ruby.vercel.app">Live site</a> · <a href="https://github.com/FT-snow/aegis">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://guitar-ringo.vercel.app"><img src="assets/guitar-ringo.jpg" alt="Guitar Ringo screenshot"></a>
+      <h3>Guitar Ringo</h3>
+      <p>Type a song and get its lead guitar as a moving tab, plus the song with the lead muted.</p>
+      <p><sub>Python, Demucs, Next.js, Convex</sub></p>
+      <p><a href="https://guitar-ringo.vercel.app">Live site</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mimir-x.vercel.app"><img src="assets/research-mesh.jpg" alt="Research Mesh screenshot"></a>
+      <h3>Research Mesh</h3>
+      <p>Search for papers and walk the links between them in a 3D graph.</p>
+      <p><sub>Next.js, Three.js, Convex</sub></p>
+      <p><a href="https://mimir-x.vercel.app">Live site</a> · <a href="https://github.com/FT-snow/mimir">Code</a></p>
     </td>
   </tr>
 </table>
@@ -87,30 +103,10 @@ I study computer science at Manipal University Jaipur. I build full-stack web ap
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://aegis-demo-ruby.vercel.app"><img src="assets/aegis.jpg" alt="Aegis screenshot"></a>
-      <h4>Aegis</h4>
-      <p>A testnet wallet for AI agents that follows your rules and seals a receipt for every decision. Built with two teammates.</p>
-      <p><a href="https://aegis-demo-ruby.vercel.app">Live site</a> · <a href="https://github.com/FT-snow/aegis">Code</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://guitar-ringo.vercel.app"><img src="assets/guitar-ringo.jpg" alt="Guitar Ringo screenshot"></a>
-      <h4>Guitar Ringo</h4>
-      <p>Type a song and get its lead guitar as a moving tab, plus the song with the lead muted.</p>
-      <p><a href="https://guitar-ringo.vercel.app">Live site</a></p>
-    </td>
-    <td width="33%" valign="top">
       <a href="https://trainyard-mauve.vercel.app"><img src="assets/trainyard.jpg" alt="Trainyard screenshot"></a>
       <h4>Trainyard</h4>
       <p>Train AI models on your own data and your own machine, and watch them learn.</p>
       <p><a href="https://trainyard-mauve.vercel.app">Live site</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://mimir-x.vercel.app"><img src="assets/research-mesh.jpg" alt="Research Mesh screenshot"></a>
-      <h4>Research Mesh</h4>
-      <p>Search for papers and walk the links between them in a 3D graph.</p>
-      <p><a href="https://mimir-x.vercel.app">Live site</a> · <a href="https://github.com/FT-snow/mimir">Code</a></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://cram-nine-gamma.vercel.app"><img src="assets/cram.jpg" alt="cram screenshot"></a>
