@@ -4,15 +4,6 @@ I study computer science at Manipal University Jaipur. I build full-stack web ap
 
 [Portfolio](https://prakhar-upadhyay.vercel.app) · [Résumé](https://prakhar-upadhyay.vercel.app/cv) · [LinkedIn](https://www.linkedin.com/in/prakhar-upadhyay-4790572bb) · [Email](mailto:boiz.prakhar@gmail.com)
 
-## Hackathon wins
-
-| Event | Result | Date |
-| --- | --- | --- |
-| Build the Future with AI | Winner, and Best UI/UX | June 2026 |
-| AI Agent Hackathon, IIM Nagpur | First place | May 2026 |
-| Manipal India Hackathon | First place and a ₹25 lakh grant, with [Salus](https://salus-main.vercel.app) | April 2026 |
-| InnovateX, VIT Vellore | First place, with [grAIder](https://github.com/FT-snow/grAIder) | November 2025 |
-
 ## Selected work
 
 <table>
