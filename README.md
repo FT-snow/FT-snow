@@ -76,10 +76,8 @@ I study computer science at Manipal University Jaipur and work as a software dev
 
 ## Tools I use
 
-| | |
-| --- | --- |
-| **Languages** | TypeScript, Python, Java, C++ |
-| **Frontend** | React, Next.js, Three.js, Tailwind CSS |
-| **Backend** | Node.js, FastAPI, Convex, PostgreSQL |
-| **AI** | Claude API, RAG pipelines, MediaPipe |
-| **Infrastructure** | Docker, Git, Vercel |
+- **Languages:** TypeScript, Python, Java, C++
+- **Frontend:** React, Next.js, Three.js, Tailwind CSS
+- **Backend:** Node.js, FastAPI, Convex, PostgreSQL
+- **AI:** Claude API, RAG pipelines, MediaPipe
+- **Infrastructure:** Docker, Git, Vercel
